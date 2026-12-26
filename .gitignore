@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv-clean/
+venv/
+.pytest_cache/
+.streamlit/secrets.toml
+runs/
+runs_flow_test/
+data/
+*.pt
+pdf_text.txt
+.DS_Store
+Thumbs.db

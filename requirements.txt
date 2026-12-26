@@ -1,0 +1,9 @@
+numpy>=1.24
+Pillow>=10.0
+cryptography>=41.0
+# Optional: enables the ShareCNN classifier. If PyTorch is blocked (e.g. Windows
+# Application Control) the app falls back to a NumPy statistical share check.
+torch>=2.1
+streamlit>=1.49
+matplotlib>=3.7
+pytest>=8.0
